@@ -14,6 +14,7 @@ I'm passionate about turning complex business requirements into intuitive and el
 - **Cloud & DevOps**: AWS (EC2, S3, Lambda), Docker, GitHub Actions, Firebase  
 - **Testing**: Jest, Vitest, JUnit  
 - **Other Tools**: Git, Postman, Swagger, Figma, Photoshop, SEO Optimization
+- **AI**: OpenAI API, Anthropic Claude, LLM Integration, AI Agents, Agentic Workflows, Prompt Engineering, Context Engineering, AI Skills Development, AI-powered Automation, MCP (Model Context Protocol), RAG (Retrieval-Augmented Generation).
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/adyenko/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaduenko/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adyenko.job@gmail.com) 
